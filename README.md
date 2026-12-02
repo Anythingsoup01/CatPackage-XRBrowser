@@ -14,8 +14,7 @@ XRUIPointer does the touching and pointing) and an Event System.
 - Grab the bar under the window (a fist, a pinch or the grip near it; or point at it and
   squeeze) to move it. It turns to face you.
 - The keyboard comes up when a page wants typing; **Keys** brings it up any time.
-- Links that open a new window, and sign-in popups, open in windows beside it.
-
-`Tools/make_prefab.py` generates its prefab with the Web Browser package's own generator (give
-it that package's folder, or keep the two repositories side by side), so the window stays like
-the element.
+- Links that open a new window, and sign-in popups, open as tabs.
+- **Touch Screen** (on the XR Browser): used only by touch, like a tablet. The lasers pass it by;
+  fingertips press, drag and scroll it, and a hand near the bar still grabs it.
+- Your hands show in front of it (world-space UI is hidden by what's in front of it).

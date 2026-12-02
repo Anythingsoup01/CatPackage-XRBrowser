@@ -8,7 +8,7 @@ Description: >-
   up when a page wants typing; grab the bar under it to move it. Pages' new windows open beside it.
 Author: CatEngine
 License: Apache-2.0
-ScriptAPI: 8
+ScriptAPI: 11
 Dependencies:
   OpenXR: ">=0.8.0"
   WebBrowser: ">=0.2.0"

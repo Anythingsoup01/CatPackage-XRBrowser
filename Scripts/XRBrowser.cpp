@@ -26,6 +26,8 @@ void XRBrowser::OnStart() {
     m_Page = (uint64_t)page;
 }
 
+void XRBrowser::OnDestroy() { XR::SetTouchOnly((uint64_t)*this, false); }
+
 void XRBrowser::FaceHead() {
   const XRPose head = XR::ToWorld(XR::GetHeadPose());
   if (!head.Valid)
@@ -48,6 +50,7 @@ glm::vec3 XRBrowser::HandleWorld() const {
 }
 
 void XRBrowser::OnUpdate(float ts) {
+  XR::SetTouchOnly((uint64_t)*this, TouchScreen); // (the whole window: the page, its bars, its keyboard)
   if (!XR::IsActive())
     return;
   if (!m_Placed) { // (turned toward whoever's looking, when it opens)
