@@ -77,7 +77,7 @@ void XRBrowser::OnUpdate(float ts) {
     for (int h = 0; h < 2 && m_Grabbing < 0; ++h) {
       const XRHand hand = (XRHand)h;
       const XRPose grip = XR::ToWorld(XR::GetHandPose(hand));
-      if (!grip.Valid || Get().Hands[h].Holding)
+      if (!grip.Valid || XR::GetHeld(hand))
         continue;
       const bool tracked = XR::IsHandTracked(hand);
       const bool closing = tracked ? XR::PinchStarted(hand, XRFinger::Index) || XR::GestureStarted(hand, XRGesture::Fist)

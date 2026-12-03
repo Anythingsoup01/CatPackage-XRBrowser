@@ -1,7 +1,7 @@
 #pragma once
 
 // The XR Browser's window (the "XR Browser" prefab's root): the Web Browser element on a world
-// canvas, used with your hands through the OpenXR package's XRUIPointer (touch to click, keep
+// canvas, used with your hands through the XR Rig's XR UI Pointer (touch to click, keep
 // touching to drag; point and pull the trigger from afar). This adds what a window in a room
 // needs: it turns to face you when it opens, a thumbstick scrolls the page you point at, and the
 // bar under it moves it (grab it, or point at it and squeeze).
@@ -10,9 +10,7 @@
 // and don't point or click); your fingertips (a controller's tip) press, drag and scroll it, and
 // a hand near the bar still grabs it.
 
-#include <CatScriptCore/ScriptInclude.h>
-
-#include "../../OpenXR/Scripts/XR.h"
+#include <CatScriptCore/ScriptInclude.h> // (the engine's XR: CatScriptCore/XR/XR.h)
 
 using namespace CatEngine;
 

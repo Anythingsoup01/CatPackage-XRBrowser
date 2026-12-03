@@ -1,7 +1,7 @@
 Name: XRBrowser
 DisplayName: XR Browser
-Version: 0.3.0
-AddonFor: [OpenXR, WebBrowser]
+Version: 0.4.0
+AddonFor: [WebBrowser]
 Description: >-
   The Web Browser package in a window of its own for XR: touch the page to click, keep touching
   to drag, point and pull the trigger from afar, a thumbstick to scroll; a keyboard that comes
@@ -9,9 +9,8 @@ Description: >-
   the lasers pass it by. Your hands show in front of it. Pages' new windows open as tabs.
 Author: CatEngine
 License: Apache-2.0
-ScriptAPI: 11
+ScriptAPI: 18
 Dependencies:
-  OpenXR: ">=0.9.0"
   WebBrowser: ">=0.3.0"
 Keywords: [web, browser, xr, vr]
 CreateMenu:
